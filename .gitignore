@@ -1,0 +1,26 @@
+# Binaries
+bin/
+obj/
+
+# Test results
+TestResults/
+*.trx
+
+# NuGet packages
+packages/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Selenium WebDriver
+selenium-manager
